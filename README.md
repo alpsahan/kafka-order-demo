@@ -70,7 +70,8 @@ Consumed events are stored in the event_log table under the PostgreSQL schema:or
 🧪 How to Run
 
 1. Start Kafka
-Run Kafka locally on:localhost:9092
+Run Kafka locally on:
+localhost:9092
 
 2. Configure PostgreSQL
 Make sure PostgreSQL is running and the required schema exists:
