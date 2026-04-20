@@ -44,11 +44,14 @@ The consumer service listens to the Kafka topic, consumes the incoming order eve
 ## 📂 Project Structure
 
 kafka-order-demo
- ┣ order-producer-service
+
+ ┣ order-producer-service 
+ 
  ┗ order-consumer-service
 
 
 📮 Producer Endpoint
+
 
 Create Order
 POST /api/orders
@@ -63,32 +66,45 @@ Example request body:
 
 Example response:Order event sent successfully
 
+
 🗄️ Database
+
 
 Consumed events are stored in the event_log table under the PostgreSQL schema:order_event
 
+
 🧪 How to Run
 
-1. Start Kafka
+
+1. Start Kafka 
+
 Run Kafka locally on:
 localhost:9092
 
 2. Configure PostgreSQL
+
 Make sure PostgreSQL is running and the required schema exists:
 CREATE SCHEMA order_event;
 
 3. Run services
+
 Start the services in this order:
 order-consumer-service
 order-producer-service
 
 4. Send a request
+
 Send a POST request to:http://localhost:8081/api/orders
 with the example JSON body above.
 
-✅ Result
-When a request is sent:
-producer publishes the event to Kafka
-consumer receives the event
-event is persisted into PostgreSQL
 
+✅ Result
+
+
+When a request is sent:
+
+producer publishes the event to Kafka
+
+consumer receives the event
+
+event is persisted into PostgreSQL
